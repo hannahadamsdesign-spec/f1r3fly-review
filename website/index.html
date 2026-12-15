@@ -28,14 +28,14 @@
 <nav class="site-nav" aria-label="Main navigation">
   <div class="nav-container">
     <div class="nav-logo-area">
-      <a href="#home" class="nav-logo">
+      <a href="#hero" class="nav-logo">
         <img src="images/f1r3fly-io-horizontal-logo-color-on-dark.svg" alt="F1R3FLY.IO" class="nav-logo-wordmark">
       </a>
       <span class="nav-logo-subtitle">A Subsidiary of <a href="https://f1r3fly.com" target="_blank" rel="noopener">F1R3FLY Industries</a></span>
     </div>
 
     <ul class="nav-links">
-      <li><a href="#home">Home</a></li>
+      <li><a href="#hero">Home</a></li>
       <li class="nav-divider" aria-hidden="true">|</li>
       <li><a href="#technology">Technology</a></li>
       <li class="nav-divider" aria-hidden="true">|</li>
@@ -70,7 +70,7 @@
   <!-- Mobile Dropdown Menu -->
   <div class="mobile-menu-panel" id="mobileMenuOverlay" aria-hidden="true">
     <div class="mobile-menu">
-      <a href="#home">Home</a>
+      <a href="#hero">Home</a>
       <a href="#technology">Technology</a>
       <span class="mobile-section-label">Solutions</span>
       <a href="#developers">Developers</a>
@@ -89,7 +89,8 @@
 
 <main id="app">
 <!-- ============ HERO ============ -->
-<section id="hero" class="hero">
+<section id="hero" class="hero" style="padding-top:152px;"><!-- padding-top is temporary, 2026-12-14: keeps the ASI announcement clear of the taller phone nav. Remove it when the hero logo comes back. -->
+  <span id="asi-chain" aria-hidden="true" style="position:absolute; top:0; left:0;"></span><!-- anchor for https://f1r3fly.io/#asi-chain -->
   <div class="hero-parallax-bg" id="heroBg"></div>
   <div class="hero-parallax-treeline hero-parallax-treeline-left" id="heroTreelineLeft"></div>
   <div class="hero-parallax-treeline hero-parallax-treeline-right" id="heroTreelineRight"></div>
@@ -101,10 +102,23 @@
 
   <div class="hero-content">
     <h1 class="visually-hidden">F1R3FLY.IO: the AI-native execution layer for verifiable Web3 and agentic systems</h1>
+    <!-- Hero logo and subsidiary line parked 2026-12-14 while the ASI Chain announcement holds the hero (Hannah: "for now"). To restore: delete the ASI block below and uncomment these four lines.
     <div class="hero-logo">
       <img src="images/f1r3fly-io-vertical-logo.svg" alt="F1R3FLY.IO" loading="eager" width="200" height="178">
     </div>
     <p class="hero-subsidiary">A Subsidiary of <br class="mobile-break"><a href="https://f1r3fly.com" target="_blank" rel="noopener">F1R3FLY Industries</a></p>
+    -->
+    <!-- ASI Chain public testnet (added 2026-12-14, in the hero for now) -->
+    <img src="images/ff.io-badge-built-on-color-transp-dark.svg" alt="Built on F1R3FLY.IO" width="332" height="44" loading="eager" style="display:block; width:332px; max-width:100%; height:auto; margin:0 auto 32px;">
+    <div class="label">ASI Chain public testnet</div>
+    <h2 style="margin-top:0; text-wrap:balance;">The ASI Chain public testnet is live, and it is built on F1R3FLY.</h2>
+    <p class="section-intro" style="text-wrap:balance;">ASI Chain is a Layer 1 blockDAG for AI agents, built by SingularityNET and F1R3FLY for the ASI Alliance.</p>
+    <p style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:16px 32px; margin:0;">
+      <a href="https://superintelligence.io/asi-alliance-opens-public-asi-chain-testnet-for-ai-agents-as-singularitynet-launches-omega-hive-alpha/" target="_blank" rel="noopener" class="gradient-btn btn-developer">Read the announcement</a>
+      <a href="https://wallet.testnet.asichain.io" target="_blank" rel="noopener" style="color:var(--color-accent); text-decoration:none;">→ Try the testnet wallet</a>
+      <a href="https://docs.asichain.io" target="_blank" rel="noopener" style="color:var(--color-accent); text-decoration:none;">→ ASI Chain documentation</a>
+    </p>
+    <!-- /ASI Chain public testnet -->
     <a href="#home" class="hero-arrow">
       <img src="images/arrow.svg" alt="Scroll to top" width="55" height="55">
     </a>
